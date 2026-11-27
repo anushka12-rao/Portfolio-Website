@@ -126,11 +126,11 @@ CLIENT_URL=http://localhost:5173
 MONGODB_URI=mongodb://127.0.0.1:27017/portfolio-cms
 
 # Session Secret (Use a random 32+ character string in production)
-SESSION_SECRET=portfolio_super_secure_session_secret_key_random_32_chars
+SESSION_SECRET=
 
 # Admin Seeder Defaults
-ADMIN_EMAIL=admin@portfolio.local
-ADMIN_PASSWORD=Admin@123456
+ADMIN_EMAIL=
+ADMIN_PASSWORD=
 
 # Cloudinary (Optional: leaves empty to use local storage fallback in backend/uploads)
 CLOUDINARY_CLOUD_NAME=
