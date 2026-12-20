@@ -55,7 +55,7 @@ export default function Home() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-300 text-xs font-semibold mb-6">
               <span className="w-2 h-2 rounded-full bg-teal-400 animate-ping"></span>
-              <span>Available for engineering opportunities & consulting</span>
+              <span>Open to Summer 2027 SDE Internships & Collaborations</span>
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-tight">
@@ -184,7 +184,8 @@ export default function Home() {
               Have a project or opportunity in mind?
             </h2>
             <p className="text-slate-300 text-base leading-relaxed">
-              I'm always eager to collaborate on ambitious web applications, high-throughput backend services, or architectural consulting.
+              I'm actively looking for Software Development Engineer (SDE) internship opportunities and exciting full-stack or AI engineering collaborations.
+
             </p>
             <div className="pt-4 flex flex-wrap justify-center gap-4">
               <Link to="/contact">
