@@ -62,7 +62,7 @@ export default function About() {
           <div className="p-6 rounded-3xl bg-slate-900 border border-slate-800 space-y-6">
             <div className="aspect-square w-full rounded-2xl overflow-hidden bg-slate-950">
               <img
-                src={profile?.avatar || 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80'}
+                src={profile?.avatar || ''}
                 alt={profile?.name}
                 className="w-full h-full object-cover"
               />
