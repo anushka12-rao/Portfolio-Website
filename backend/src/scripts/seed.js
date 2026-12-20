@@ -34,14 +34,14 @@ const seed = async () => {
     const profileCount = await Profile.countDocuments();
     if (profileCount === 0) {
       await Profile.create({
-        name: 'Alex Morgan',
-        headline: 'Full-Stack Software Engineer & Distributed Systems Architect',
-        bio: 'Passionate engineer with 6+ years of experience engineering high-performance web applications, robust cloud microservices, and elegant developer platforms. Dedicated to writing clean, maintainable code and building delightful user experiences.',
-        email: 'alex.morgan@example.com',
-        location: 'San Francisco, CA / Remote',
+        name: 'Anushka Rao',
+        headline: "Aspiring Software Development Engineer | B.Tech CSE '28",
+        bio: 'B.Tech CSE student at University of Lucknow (Class of 2028) passionate about Data Structures & Algorithms in C++, full-stack web development, and building AI/RAG applications like AlgoViz and StudyFlow.',
+        email: 'anushkarao.lu.cse@gmail.com',
+        location: 'Lucknow, India',
         github: 'https://github.com',
         linkedin: 'https://linkedin.com',
-        resumeUrl: 'https://example.com/resume.pdf'
+        resumeUrl: 'https://github.com'
       });
       logger.info('Default profile seeded.');
     }

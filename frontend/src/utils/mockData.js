@@ -1,18 +1,18 @@
 export const mockProfile = {
-  name: "Alex Morgan",
-  headline: "Full-Stack Software Engineer & Distributed Systems Architect",
-  bio: "Passionate engineer with 6+ years of experience engineering high-performance web applications, robust cloud microservices, and elegant developer platforms. Dedicated to writing clean, maintainable code and building delightful user experiences.",
-  email: "alex.morgan@example.com",
-  location: "San Francisco, CA / Remote",
+  name: "Anushka Rao",
+  headline: "Aspiring Software Development Engineer | B.Tech CSE '28",
+  bio: "B.Tech CSE student at University of Lucknow (Class of 2028) passionate about Data Structures & Algorithms in C++, full-stack web development, and building AI/RAG applications like AlgoViz and StudyFlow.",
+  email: "anushkarao.lu.cse@gmail.com",
+  location: "Lucknow, India",
   github: "https://github.com",
   linkedin: "https://linkedin.com",
   resumeUrl: "#",
-  avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+  avatar: "",
   stats: [
-    { label: "Years Experience", value: "6+" },
-    { label: "Completed Projects", value: "35+" },
-    { label: "Production Users", value: "250K+" },
-    { label: "Code Contributions", value: "1.2K+" }
+    { label: "CGPA", value: "8.06" },
+    { label: "Completed Projects", value: "4+" },
+    { label: "Graduation Batch", value: "2028" },
+    { label: "DSA Problems Solved", value: "25+" }
   ]
 };
 

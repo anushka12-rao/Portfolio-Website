@@ -63,7 +63,7 @@ export default function Home() {
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-slate-300 leading-relaxed max-w-2xl font-normal">
-              Hi, I'm <strong className="text-white font-semibold">{profile?.name || 'Alex Morgan'}</strong>. {profile?.headline || 'Full-Stack Software Engineer & Distributed Systems Architect'}.
+              Hi, I'm <strong className="text-white font-semibold">{profile?.name || 'Anushka Rao'}</strong>. {profile?.headline || 'Aspiring Software Development Engineer | B.Tech CSE \'28'}.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">

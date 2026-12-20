@@ -26,7 +26,7 @@ export default function About() {
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
-            Hi, I'm {profile?.name || 'Alex Morgan'}.
+            Hi, I'm {profile?.name || 'Anushka Rao'}.
           </h1>
 
           <p className="text-xl text-teal-400 font-medium">
