@@ -19,7 +19,7 @@ export default function ProjectCard({ project }) {
       {/* Image thumbnail */}
       <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
         <img
-          src={image || ''}
+          src={image || 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80'}
           alt={title}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           loading="lazy"
